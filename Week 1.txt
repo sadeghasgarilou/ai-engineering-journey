@@ -1,0 +1,8 @@
+Day 0	ساخت GitHub Repository جدید
+Day 1	آموزش Git و GitHub و اولین Commit
+Day 2	ساختار Markdown و README
+Day 3	نصب و راه‌اندازی Notion و ساخت Dashboard
+Day 4	ساخت Daily Learning Tracker
+Day 5	آشنایی با مدیریت دوره‌ها و Certificateها
+Day 6	تمرین مستندسازی یک جلسه آموزشی
+Day 7	مرور و ارزیابی محیط یادگیری

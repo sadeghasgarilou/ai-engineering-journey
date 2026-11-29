@@ -248,7 +248,7 @@ Track the development and completion of each practical project.
 ## Current Status
 
 - Current Phase: Phase 0 — Learning Infrastructure
-- Current Day: Day 0
+- Current Day: Day 1
 - Technical Learning: 2 hours/day
 - English Learning: 1 hour/day
 

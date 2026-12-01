@@ -29,7 +29,7 @@
 
 ## Practical Exercises
 
-- [x] Created `docs/markdown-practice.md`.
+- [x] Created `docs/other/markdown-practice.md`.
 - [x] Practiced essential Markdown syntax.
 - [x] Practiced code blocks with syntax highlighting.
 - [x] Created tables, lists, links, and task lists.

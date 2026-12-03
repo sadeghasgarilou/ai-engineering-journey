@@ -44,7 +44,7 @@ See the [full roadmap](./docs/RoadMap.md).
 
 - Current Phase: Phase 0 — Learning Infrastructure
 - Current Week: Week 1
-- Current Day: Day 6
+- Current Day: Day 7
 
 See the [daily learning logs](./progress/).
 

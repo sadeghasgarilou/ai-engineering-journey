@@ -3,12 +3,12 @@
 ## Phase 0 — Learning Infrastructure
 **Duration: Week 1**
 
-- [ ] GitHub
-- [ ] Git
-- [ ] Notion
-- [ ] Development Environment
-- [ ] Documentation Workflow
-- [ ] Learning Management System
+- [x] GitHub
+- [x] Git
+- [x] Notion
+- [x] Development Environment
+- [x] Documentation Workflow
+- [x] Learning Management System
 
 **Expected Outcome:**
 A complete and organized learning environment.
